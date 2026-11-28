@@ -3,7 +3,7 @@
 Clean, modern, light-themed multi-page developer portfolio for **Akhilesh Chaubey** (MCA Scholar at KIET Deemed to be University, Full-Stack & AI Systems Developer).
 
 🌐 Live Portfolio
-Visit: https://lively-blini-bd42ec.netlify.app/
+Visit: https://lively-blini-bd42ec.netlify.app/<br>
 Visit: https://akhilesh-chaubey-portfolio.onrender.com/
 ## 📄 Dedicated Pages
 1. **[Home (index.html)](index.html)**: Hero section with dynamic typing, background zoom-burst particle physics, explore cards, and flagship highlights.
